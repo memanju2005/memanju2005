@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Manju 👋
 
-<!--
-**memanju2005/memanju2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔬 Researcher | 💻 Programmer | 📚 Learner
 
-Here are some ideas to get you started:
+I enjoy exploring new technologies, solving logical problems, and working on projects that make learning and development easier.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills
+- **Languages:** C, C++, Python, Java, JavaScript
+- **Web:** HTML, CSS, JS
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Linux/Unix
+
+### 💼 Projects
+Here are a few things I’ve worked on (more coming soon!):
+- 🔹 **To-Do Web App**
+- 🔹 **Database Logic Problems**
+- 🔹 **Chatbot Projects**
+- 🔹 **Hackathon Problem Solvers**
+
+### 📫 Contact
+- Email: kotabagimanju240@gmail.com
+- LinkedIn: https://www.linkedin.com/in/manjunath-kotabagi/
+
+---
+
+*Thanks for visiting my profile!*
